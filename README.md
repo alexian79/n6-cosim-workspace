@@ -39,6 +39,7 @@ explains where everything goes and how to rebuild it on a fresh host.
 git clone <fork-url> ~/qemu/qemu
 git clone <cosim-url> ~/qemu          # do this first or move files
 git clone <fw-url> ~/qemu/freertos-m55
+git -C ~/qemu/freertos-m55 submodule update --init   # FreeRTOS-Kernel
 
 # 2. build the machine
 cd ~/qemu/qemu && mkdir -p build && cd build
