@@ -36,9 +36,9 @@ explains where everything goes and how to rebuild it on a fresh host.
 
 ```bash
 # 1. QEMU fork + cosim suite
-git clone <fork-url> ~/qemu/qemu
-git clone <cosim-url> ~/qemu          # do this first or move files
-git clone <fw-url> ~/qemu/freertos-m55
+git clone https://github.com/alexian79/qemu ~/qemu/qemu
+git clone https://github.com/alexian79/stm32n6-cosim ~/qemu   # do this first or move files
+git clone https://github.com/alexian79/freertos-m55 ~/qemu/freertos-m55
 git -C ~/qemu/freertos-m55 submodule update --init   # FreeRTOS-Kernel
 
 # 2. build the machine
@@ -57,7 +57,7 @@ cd ~ && ~/zenv/bin/west init -l zephyr
 ~/zenv/bin/west update hal_stm32 cmsis cmsis_6
 
 # 4. Zephyr apps
-git clone <guests-url> ~/zephyr-n6-guests
+git clone https://github.com/alexian79/zephyr-n6-guests ~/zephyr-n6-guests
 ```
 
 Toolchain: `arm-none-eabi-gcc` on PATH (this box uses the
